@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nafisha Anjum — Trustworthy AI Research</title>
+  <meta name="description" content="Nafisha Anjum is an AI researcher working on secure, reliable and trustworthy machine learning for healthcare and other high-stakes settings.">
+  <meta property="og:title" content="Nafisha Anjum — Trustworthy AI Research">
+  <meta property="og:description" content="Federated learning security, reliable medical image segmentation, and bounded autonomous defense for hospital networks.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ECEAF4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('na-theme');
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="Nafisha Anjum, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="5"/><circle class="o" cx="20" cy="20" r="14"/></svg>
+      <span>Nafisha Anjum</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#path">Path</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme" id="themeToggle" type="button" aria-label="Switch to dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path class="rays" d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas id="fedCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <p class="hero__role reveal-load" style="--d:.1s">AI researcher in trustworthy machine learning</p>
+        <h1 class="hero__title" aria-label="Nafisha Anjum">
+          <span class="line"><span class="word" data-split>Nafisha</span></span>
+          <span class="line"><span class="word" data-split>Anjum</span></span>
+        </h1>
+        <p class="hero__lede reveal-load" style="--d:.9s">
+          I study what happens to an AI system after it leaves the lab — when clients collude,
+          when a model is confidently wrong, when an autonomous defender could hurt the patients it protects —
+          and I build ways to catch it.
+        </p>
+        <div class="hero__actions reveal-load" style="--d:1.1s">
+          <a class="btn btn--solid magnetic" href="#research"><span>See the research</span></a>
+          <a class="btn btn--ghost magnetic" href="#contact"><span>Get in touch</span></a>
+        </div>
+      </div>
+      <p class="hero__legend reveal-load" style="--d:1.6s" aria-hidden="true">
+        <span class="dot dot--ok"></span> clients sending updates
+        <span class="dot dot--flag"></span> a coherent clique, flagged
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__grid">
+        <h2 class="h2 about__h">Systems are only as trustworthy as the data, architecture and evaluation behind them.</h2>
+        <div class="about__body prose">
+          <p>
+            My path ran from generative models to predictive systems used by real businesses, and now to the
+            security and reliability of deployed AI. Along the way I noticed a pattern in my own work: I kept
+            building the model first and adding the human layer — usability, safety, decision support — afterwards.
+          </p>
+          <p>
+            Today my research puts that layer first. I work on federated learning security, reliable medical image
+            segmentation, and safety-bounded autonomous defense for hospital networks, and I care about reporting
+            results honestly, negative ones included.
+          </p>
+          <p>
+            I hold an M.S. in Computer Science (Artificial Intelligence) from Troy University and a B.Sc. in Computer
+            Science and Engineering from BRAC University, and I am applying to Ph.D. programs for Fall 2027.
+          </p>
+        </div>
+      </div>
+
+      <ul class="figures" aria-label="Results from my published work">
+        <li class="figure">
+          <span class="figure__n"><span data-count="94.2" data-decimals="1">94.2</span>%</span>
+          <span class="figure__t">threat-detection accuracy from a CNN/RNN risk framework for MIS platforms</span>
+        </li>
+        <li class="figure">
+          <span class="figure__n">+<span data-count="16.4" data-decimals="1">16.4</span>%</span>
+          <span class="figure__t">decision accuracy for small and medium enterprises using AI decision support</span>
+        </li>
+        <li class="figure">
+          <span class="figure__n">−<span data-count="35.6" data-decimals="1">35.6</span>%</span>
+          <span class="figure__t">decision time across the same study of <span data-count="62">62</span> firms</span>
+        </li>
+        <li class="figure">
+          <span class="figure__n">+<span data-count="18.9" data-decimals="1">18.9</span></span>
+          <span class="figure__t">points of worst-case accuracy from EHT-CCE across five real federated datasets</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="research section" id="research">
+      <header class="section__head">
+        <h2 class="h2">Current research</h2>
+        <p class="section__sub">Three projects, one question: how do we know when to stop trusting an AI system?</p>
+      </header>
+
+      <div class="projects">
+        <article class="project" data-glyph="cce">
+          <button class="project__head" type="button" aria-expanded="false" aria-controls="p-cce">
+            <canvas class="glyph" width="120" height="120" aria-hidden="true"></canvas>
+            <span class="project__titles">
+              <span class="project__name">EHT-CCE</span>
+              <span class="project__tag">Catching colluding clients in federated learning</span>
+            </span>
+            <span class="project__toggle" aria-hidden="true"></span>
+          </button>
+          <div class="project__body" id="p-cce" inert>
+            <div class="project__inner">
+            <div class="project__cols">
+              <p>
+                Trust engines in federated learning usually reward clients whose updates align with the group. We found
+                that this rates coordinated attackers as the <em>most</em> trustworthy clients, because colluding attackers
+                have to agree with each other.
+              </p>
+              <p>
+                Cross-Client Coherence Entropy turns that requirement against them: it flags the near-identical similarity
+                cliques that coordinated attacks cannot avoid, without any client's raw data leaving its device. It improved
+                worst-case accuracy by up to 18.9 points across five real datasets.
+              </p>
+            </div>
+            <ul class="chips"><li>Federated learning</li><li>Byzantine robustness</li><li>Privacy</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-glyph="sg">
+          <button class="project__head" type="button" aria-expanded="false" aria-controls="p-sg">
+            <canvas class="glyph" width="120" height="120" aria-hidden="true"></canvas>
+            <span class="project__titles">
+              <span class="project__name">SilentGuard</span>
+              <span class="project__tag">Flagging medical segmentations that are confidently wrong</span>
+            </span>
+            <span class="project__toggle" aria-hidden="true"></span>
+          </button>
+          <div class="project__body" id="p-sg" inert>
+            <div class="project__inner">
+            <div class="project__cols">
+              <p>
+                A segmentation model that is wrong and unsure is easy to catch. One that is wrong and confident is not.
+                SilentGuard is a test-time reliability layer that flags those outputs for human review.
+              </p>
+              <p>
+                It needs no retraining and no ground truth at inference time, so it can sit on top of models that are
+                already deployed, and it is benchmarked across several public medical imaging datasets.
+              </p>
+            </div>
+            <ul class="chips"><li>Medical imaging</li><li>Uncertainty</li><li>Out-of-distribution detection</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-glyph="cbad">
+          <button class="project__head" type="button" aria-expanded="false" aria-controls="p-cbad">
+            <canvas class="glyph" width="120" height="120" aria-hidden="true"></canvas>
+            <span class="project__titles">
+              <span class="project__name">CBAD</span>
+              <span class="project__tag">Clinically-Bounded Autonomous Defense for hospital networks</span>
+            </span>
+            <span class="project__toggle" aria-hidden="true"></span>
+          </button>
+          <div class="project__body" id="p-cbad" inert>
+            <div class="project__inner">
+            <div class="project__cols">
+              <p>
+                An autonomous incident-response agent can stop an attack by isolating a device — but in a hospital, that
+                device might be keeping a patient alive. CBAD bounds what the defender may do by each device's clinical
+                criticality.
+              </p>
+              <p>
+                The study is pre-registered, tested against both scripted and LLM-driven agentic attackers on real
+                medical IoT network traffic, and checks every action against a verifiable safety shield.
+              </p>
+            </div>
+            <ul class="chips"><li>Cybersecurity</li><li>Medical IoT</li><li>Safe autonomy</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="research__note">Ongoing work with Md Mostafizur Rahman, where I am a co-author.</p>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="pubs section" id="publications">
+      <header class="section__head">
+        <h2 class="h2">Publications</h2>
+      </header>
+      <ol class="publist">
+        <li class="pub">
+          <span class="pub__year">2025</span>
+          <div class="pub__main">
+            <h3 class="pub__title"><a href="https://jisem-journal.com/index.php/journal/article/view/12172/5652" target="_blank" rel="noopener">AI-Driven Decision Support Systems for Strategic Business Intelligence in Small and Medium Enterprises (SMEs)</a></h3>
+            <p class="pub__authors"><b>Anjum, N.</b>, Rakib, A. R., Biswas, S., Rahman, M. M.</p>
+            <p class="pub__venue">Journal of Information Systems Engineering and Management, 10(57s)</p>
+            <p class="pub__note">An AI decision-support prototype evaluated with 62 SMEs: decision accuracy up 16.4%, decision time down 35.6%, user satisfaction up 22.8%.</p>
+          </div>
+        </li>
+        <li class="pub">
+          <span class="pub__year">2024</span>
+          <div class="pub__main">
+            <h3 class="pub__title"><a href="https://www.ijcnis.org/index.php/ijcnis/article/view/8548" target="_blank" rel="noopener">Cybersecurity Risk Assessment Framework for MIS Platforms Using Deep Learning Techniques</a></h3>
+            <p class="pub__authors">Rakib, A. R., Biswas, S., <b>Anjum, N.</b>, Rahman, M. M.</p>
+            <p class="pub__venue">International Journal of Communication Networks and Information Security, 16(5), 1082–1092</p>
+            <p class="pub__note">Replaced signature-based detection with CNN and RNN models, reaching 94.2% threat-detection accuracy on novel threats.</p>
+          </div>
+        </li>
+        <li class="pub">
+          <span class="pub__year">2024</span>
+          <div class="pub__main">
+            <h3 class="pub__title"><a href="https://ieeexplore.ieee.org/abstract/document/10636901" target="_blank" rel="noopener">The Car Image Generation Quality of DCGAN and VSGAN: A Comparative Study</a></h3>
+            <p class="pub__authors"><b>Anjum, N.</b>, Shayer, M. A., Mim, S. I., Chowdhury, M. A. S., Preoshi, N. N. I.</p>
+            <p class="pub__venue">IEEE conference publication</p>
+            <p class="pub__note">Five GAN architectures compared on the Stanford Cars dataset under identical settings. VSGAN produced the clearest images and converged fastest; DCGAN trained fastest.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PATH -->
+    <section class="path section" id="path">
+      <header class="section__head">
+        <h2 class="h2">How I got here</h2>
+        <p class="section__sub">Each project moved the question a step further from the model and closer to the people relying on it.</p>
+      </header>
+      <ol class="timeline" id="timeline">
+        <li class="tl">
+          <span class="tl__when">BRAC University, Dhaka, 2018 to 2022</span>
+          <h3 class="tl__what">B.Sc. in Computer Science and Engineering</h3>
+          <p>My first research, which I led as first author: a controlled comparison of five generative adversarial networks. It taught me how to make a comparison mean something. The question was only whether the model was good.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">Troy University, Alabama, 2023 to 2025</span>
+          <h3 class="tl__what">M.S. in Computer Science, Artificial Intelligence</h3>
+          <p>Coursework and supervised projects in artificial intelligence and machine learning with Prof. Long Ma.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">Troy University</span>
+          <h3 class="tl__what">AutoML platform</h3>
+          <p>A Flask application that takes a dataset from upload through preprocessing, model selection, training and deployment, choosing among models like Random Forest, XGBoost and logistic regression by data type, so someone without an ML background can get a working model.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">Troy University, Specialized Study</span>
+          <h3 class="tl__what">An anime-themed educational chatbot for children</h3>
+          <p>Built with my team using Cohere and NLP models, with a React front end: conversations, quizzes, text-to-speech and PDF-based quizzes, plus content filtering, restricted-topic detection and alerts to a responsible adult. My first system where safety, not accuracy, set the design.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">Project</span>
+          <h3 class="tl__what">Stock sentiment analyzer</h3>
+          <p>LSTM and ARIMA price forecasting combined with VADER and BERT sentiment from news and social media, pulled live from Alpha Vantage and NewsAPI and shown in interactive Plotly, Dash and D3.js charts.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">2024 to 2025</span>
+          <h3 class="tl__what">Published security and decision-support work</h3>
+          <p>A threat-detection framework measured by what it catches, then a study of 62 firms where, for the first time, the outcomes I measured were human ones.</p>
+        </li>
+        <li class="tl">
+          <span class="tl__when">Now</span>
+          <h3 class="tl__what">Trustworthy AI research and Ph.D. applications</h3>
+          <p>EHT-CCE, SilentGuard and CBAD — each a different way of bounding an automated decision — and applications for Fall 2027.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- TEACHING + SKILLS -->
+    <section class="extra section">
+      <div class="extra__grid">
+        <div>
+          <h2 class="h3">Teaching</h2>
+          <p class="prose">I worked as a peer tutor at Troy University for a semester, in mathematics, physics and chemistry. Explaining new material to students sharpened how I communicate, and it is why I want a career that combines research with teaching and mentoring.</p>
+        </div>
+        <div>
+          <h2 class="h3">Tools I work with</h2>
+          <dl class="skills">
+            <dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face Transformers, OpenCV, NLTK</dd>
+            <dt>Deep learning</dt><dd>GANs, CNNs, RNNs, LSTMs, autoencoders, transfer learning</dd>
+            <dt>Programming</dt><dd>Python, Java, MATLAB, SQL, shell scripting</dd>
+            <dt>Data</dt><dd>Feature engineering, statistical modeling, Matplotlib, Seaborn, Tableau, Power BI</dd>
+            <dt>Databases and cloud</dt><dd>MySQL, MongoDB, Firebase, AWS, Google Cloud, Azure</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <h2 class="contact__h">Let's talk about trustworthy AI.</h2>
+      <p class="contact__sub">I'm looking for Ph.D. positions starting Fall 2027 and research collaborations in secure, reliable machine learning.</p>
+      <a class="contact__mail magnetic" href="mailto:nafishaanjum.30522@gmail.com"><span>nafishaanjum.30522@gmail.com</span></a>
+      <ul class="socials" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="year">2026</span> Nafisha Anjum</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
